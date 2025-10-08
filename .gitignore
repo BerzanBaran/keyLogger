@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+*.nupkg
+# Packages
+*.snupkg
+# Visual Studio Code
+.vscode/
+# Windows
+Thumbs.db
+Desktop.ini
+# Others
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
