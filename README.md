@@ -1,34 +1,37 @@
 # Gamer Keylogger
 
-Bu proje, .NET 9 ve C# 13 ile geliştirilmiş bir klavye dinleyici ve loglayıcı Windows Forms uygulamasıdır. Belirli tuşlara basıldığında log tutulur ve belirli bir karakter sayısına ulaşıldığında log e-posta ile gönderilir.
+Bu proje, .NET 9 ve C# 13 ile geliÅŸtirilmiÅŸ bir klavye dinleyici ve loglayÄ±cÄ± Windows Forms uygulamasÄ±dÄ±r. Belirli tuÅŸlara basÄ±ldÄ±ÄŸÄ±nda log tutulur ve belirli bir karakter sayÄ±sÄ±na ulaÅŸÄ±ldÄ±ÄŸÄ±nda log e-posta ile gÃ¶nderilir.
 
-## Özellikler
-- Klavye tuşlarını dinler ve loglar
-- Logu belirli bir e-posta adresine gönderir (Gmail SMTP ile)
-- Otomatik olarak Windows başlangıcına eklenir
+## Ã–zellikler
+- Klavye tuÅŸlarÄ±nÄ± dinler ve loglar
+- Logu belirli bir e-posta adresine gÃ¶nderir (Gmail SMTP ile)
+- Otomatik olarak Windows baÅŸlangÄ±cÄ±na eklenir
 
 ## Kurulum
-1. Projeyi klonlayın:
+1. Projeyi klonlayÄ±n:
    ```bash
    git clone https://github.com/kullaniciadi/gamer.git
    ```
-2. Visual Studio ile açın.
-3. Gerekirse NuGet paketlerini yükleyin.
+2. Visual Studio ile aÃ§Ä±n.
+3. Gerekirse NuGet paketlerini yÃ¼kleyin.
 
-## Mail Ayarları
-- Gmail SMTP kullanılır.
-- Gmail hesabınızda "Uygulama Şifresi" oluşturmanız gerekir.
-- `Form1.cs` dosyasındaki `Mail()` fonksiyonunda kendi Gmail adresinizi ve uygulama şifrenizi girin.
+4. ## TanÄ±tÄ±m Videosu
+[YouTube'da Ä°zle](https://youtu.be/egMEvgLsgZY)
 
-## Derleme ve Çalıştırma
+## Mail AyarlarÄ±
+- Gmail SMTP kullanÄ±lÄ±r.
+- Gmail hesabÄ±nÄ±zda "Uygulama Åifresi" oluÅŸturmanÄ±z gerekir.
+- `Form1.cs` dosyasÄ±ndaki `Mail()` fonksiyonunda kendi Gmail adresinizi ve uygulama ÅŸifrenizi girin.
+
+## Derleme ve Ã‡alÄ±ÅŸtÄ±rma
 - Visual Studio'da `Build > Rebuild Solution` ile derleyin.
-- Çalıştırmak için F5 veya `Debug > Start Debugging` seçin.
+- Ã‡alÄ±ÅŸtÄ±rmak iÃ§in F5 veya `Debug > Start Debugging` seÃ§in.
 
-## Güvenlik
-Bu uygulama kişisel verileri toplayabilir. Yasal ve etik kurallara uygun şekilde kullanınız.
+## GÃ¼venlik
+Bu uygulama kiÅŸisel verileri toplayabilir. Yasal ve etik kurallara uygun ÅŸekilde kullanÄ±nÄ±z.
 
-## Katkı
-Pull request ve issue açabilirsiniz.
+## KatkÄ±
+Pull request ve issue aÃ§abilirsiniz.
 
 ## Lisans
 MIT
